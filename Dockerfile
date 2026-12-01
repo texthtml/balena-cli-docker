@@ -1,4 +1,4 @@
-FROM node:24.23-alpine3.23
+FROM node:26.14-alpine3.23
 
 LABEL Description="The Balena CLI"
 
